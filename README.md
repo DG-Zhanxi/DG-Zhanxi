@@ -39,13 +39,15 @@ Turning data into insights and ideas into practical solutions.
 </p>
 
 
+
 ### Selected Projects
 
 | Project | Description |
 | --- | --- |
-| Delivery Management | AI-powered delivery management and optimization system |
-| Kangban AI | AI-assisted home rehabilitation application |
-| Game Theory System | Interactive game theory and Nash equilibrium analysis |
+| [Jiaoqi Manager](https://github.com/DG-Zhanxi/jiaoqi-manager) | An intelligent agent for order exception management and dynamic production scheduling in small-batch manufacturing, powered by CP-SAT optimization. |
+| [RenCheng](https://github.com/DG-Zhanxi/rencheng) | An emergency resource allocation and simulation platform integrating evidence-based decision-making, real-world road networks, and dynamic route replanning under uncertainty. |
+| Kangban AI | A mobile home rehabilitation application designed around an AI digital human, integrating rehabilitation training, health records, medication tracking, and family care. |
+
 
 
 ### Professional Interests
